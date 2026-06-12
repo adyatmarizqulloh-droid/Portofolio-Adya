@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adyatma Rizqulloh | Portfolio</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background:#111;
+            color:white;
+        }
+
+        section{
+            min-height:100vh;
+            padding:40px 8%;
+            position:relative;
+            overflow:hidden;
+        }
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            margin-bottom:80px;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+            gap:35px;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:white;
+            font-size:15px;
+            transition:0.3s;
+        }
+
+        nav ul li a:hover{
+            color:#3fa9f5;
+        }
+
+        .phone{
+            font-size:14px;
+        }
+
+        .overlay{
+            position:absolute;
+            inset:0;
+            background:rgba(0,0,0,0.65);
+        }
+
+        .content{
+            position:relative;
+            z-index:2;
+        }
+
+        /* HERO */
+        #hero{
+            background:
+            linear-gradient(rgba(248, 248, 248, 0.65),rgba(0,0,0,.65)),
+            url("Adya 1.JPG") center/cover no-repeat;
+        }
+
+        .hero-content{
+            margin-top:100px;
+            max-width:600px;
+        }
+
+        .hero-content h2{
+            font-size:45px;
+            font-weight:300;
+            letter-spacing:2px;
+        }
+
+        .hero-content h1{
+            font-size:75px;
+            line-height:1;
+            font-weight:800;
+        }
+
+        .hero-content p{
+            margin-top:10px;
+            font-size:25px;
+            letter-spacing:4px;
+            color:#ddd;
+        }
+
+        .buttons{
+            margin-top:40px;
+            display:flex;
+            gap:20px;
+        }
+
+        .buttons a{
+            text-decoration:none;
+            color:white;
+            border:2px solid white;
+            padding:12px 28px;
+            border-radius:30px;
+            transition:0.3s;
+        }
+
+        .buttons a:hover{
+            background:#3fa9f5;
+            border-color:#3fa9f5;
+        }
+
+        .socials{
+            margin-top:80px;
+            display:flex;
+            gap:25px;
+            flex-wrap:wrap;
+        }
+
+        .socials a{
+            color:white;
+            text-decoration:none;
+            font-size:17px;
+        }
+
+        .socials i{
+            margin-right:8px;
+        }
+
+        /* ABOUT */
+        #about{
+            background:
+            linear-gradient(rgba(225, 224, 224, 0.75),rgba(0,0,0,.75)),
+            url("Adya 2.JPG") center/cover no-repeat;
+        }
+
+        .about-wrapper{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:50px;
+            align-items:center;
+        }
+
+        .section-title{
+            font-size:45px;
+            margin-bottom:20px;
+        }
+
+        .about-text p{
+            line-height:2;
+            color:#ddd;
+            font-size:17px;
+        }
+
+        /* PORTFOLIO */
+        #portfolio{
+            background:
+            linear-gradient(rgba(201, 201, 201, 0.75),rgba(0,0,0,.75)),
+            url("Adya 3.JPG") center/cover no-repeat;
+        }
+
+        .portfolio-grid{
+            display:grid;
+            grid-template-columns:1.3fr 1fr;
+            gap:60px;
+        }
+
+        h3{
+            color:#3fa9f5;
+            margin-bottom:25px;
+            margin-top:30px;
+        }
+
+        ul{
+            list-style:none;
+        }
+
+        .experience li,
+        .skills li,
+        .hobbies li{
+            margin-bottom:18px;
+            color:#ddd;
+            line-height:1.7;
+        }
+
+        footer{
+            text-align:center;
+            padding:30px;
+            background:#0d0d0d;
+            color:#aaa;
+        }
+
+        @media(max-width:768px){
+
+            .hero-content h1{
+                font-size:55px;
+            }
+
+            .hero-content h2{
+                font-size:35px;
+            }
+
+            .hero-content p{
+                font-size:18px;
+            }
+
+            .about-wrapper,
+            .portfolio-grid{
+                grid-template-columns:1fr;
+            }
+
+            nav{
+                flex-direction:column;
+                gap:20px;
+            }
+
+            nav ul{
+                gap:15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <section id="hero">
+
+        <div class="overlay"></div>
+
+        <div class="content">
+
+            <nav>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                </ul>
+
+                <div class="phone">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    +62 819-3824-9571
+                </div>
+            </nav>
+
+            <div class="hero-content">
+
+                <h2>ADYATMA</h2>
+                <h1>RIZQULLOH</h1>
+
+                <p>Content Creator</p>
+
+                <div class="buttons">
+                    <a href="#about">About Me</a>
+                    <a href="#portfolio">Portfolio</a>
+                </div>
+
+                <div class="socials">
+
+                    <a href="https://instagram.com/adyatmarz" target="_blank">
+                        <i class="fa-brands fa-instagram"></i>
+                        @Adyatmarz
+                    </a>
+
+                    <a href="https://www.tiktok.com/" target="_blank">
+                        <i class="fa-brands fa-tiktok"></i>
+                        @Adyatma Rizqulloh
+                    </a>
+
+                    <a href="https://wa.me/6281938249571" target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        +62 819-3824-9571
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+
+        <div class="overlay"></div>
+
+        <div class="content">
+
+            <nav>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                </ul>
+            </nav>
+
+            <div class="about-wrapper">
+
+                <div class="about-text">
+
+                    <h2 class="section-title">ABOUT ME</h2>
+
+                    <p>
+                        I am a content creator who produces cinematic and
+                        entertaining random content that engages my audience.
+                        I am also a filmmaker and actor with over four years
+                        of experience, possessing strong teamwork skills and
+                        the ability to collaborate effectively in various
+                        creative environments.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio">
+
+        <div class="overlay"></div>
+
+        <div class="content">
+
+            <nav>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                </ul>
+            </nav>
+
+            <div class="portfolio-grid">
+
+                <div>
+
+                    <h3>EXPERIENCE</h3>
+
+                    <ul class="experience">
+
+                        <li>
+                            1. Participated in the JJF 2026 Film Competition
+                            as a Producer and Cameraman.
+                        </li>
+
+                        <li>
+                            2. Participated in the FFBan Film Competition
+                            in 2023 and 2024.
+                        </li>
+
+                        <li>
+                            3. Served as a volunteer organized by Tribunnews
+                            during the 2024 General Election.
+                        </li>
+
+                        <li>
+                            4. Interned at Ekbisbanten in 2024 as a Journalist
+                            and Video Editor.
+                        </li>
+
+                        <li>
+                            5. Performed Rampak Bedug at various creative
+                            events and welcoming ceremonies.
+                        </li>
+
+                    </ul>
+
+                    <h3>LANGUAGES</h3>
+
+                    <ul class="skills">
+                        <li>• Indonesian</li>
+                        <li>• English</li>
+                    </ul>
+
+                    <h3>PERSONAL SKILLS</h3>
+
+                    <ul class="skills">
+                        <li>• Creativity</li>
+                        <li>• Team Work</li>
+                        <li>• Public Speaking</li>
+                        <li>• Organisation</li>
+                    </ul>
+
+                </div>
+
+                <div>
+
+                    <h3>WHAT CAN I DO?</h3>
+
+                    <ul class="skills">
+                        <li>• Filmmaking</li>
+                        <li>• Graphic Design</li>
+                        <li>• Photography</li>
+                        <li>• Videography</li>
+                        <li>• Editing</li>
+                    </ul>
+
+                    <h3>EDUCATION</h3>
+
+                    <ul class="skills">
+                        <li>
+                            System Information<br>
+                            Universitas Pamulang
+                        </li>
+                    </ul>
+
+                    <h3>HOBBIES & INTERESTS</h3>
+
+                    <ul class="hobbies">
+                        <li>• Drawing</li>
+                        <li>• Photography</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        © 2025 Adyatma Rizqulloh. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
